@@ -1,0 +1,4 @@
+# Qodo Merge: review every new push on open pull requests
+[github_app]
+handle_push_trigger = true
+push_commands = ["/review"]
